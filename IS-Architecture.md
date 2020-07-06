@@ -20,10 +20,12 @@ The entire architecture, environment segregation, testing strategy, security mod
 
 ### User access
 [About CDF Access Management](https://docs.cognite.com/cdf/access/)
+
 [How to connect CDF to AAD](https://docs.cognite.com/cdf/access/guides/configure_cdf_azure.html)
 
 ### CDF components & data model
 [CDF components](https://docs.cognite.com/cdf/concepts/architecture.html)
+
 [CDF data model](https://docs.cognite.com/cdf/concepts/datamodel.html)
 
 
