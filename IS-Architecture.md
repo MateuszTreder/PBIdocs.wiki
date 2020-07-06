@@ -6,4 +6,4 @@ A robust and scalable architecture is essential to the success of the MVP#1 Scal
 
 
 ![GitHub Logo](https://github.com/MateuszTreder/PBIdocs/blob/master/Platform%20Architecture.png)
-Format: ![Alt Text](url)
+
