@@ -7,4 +7,5 @@ A robust and scalable architecture is essential to the success of the MVP#1 Scal
 
 ![architecture](https://github.com/MateuszTreder/PBIdocs/blob/master/Platform%20Architecture.png)
 
-![Architecture MASTER document](https://github.com/MateuszTreder/PBIdocs/blob/master/Architecture%20documentation/NOC%20MVP%231%20Scale-Up%20project%20architecture.pdf)
+!
+[Architecture MASTER document](https://github.com/MateuszTreder/PBIdocs/blob/master/Architecture%20documentation/NOC%20MVP%231%20Scale-Up%20project%20architecture.pdf)
